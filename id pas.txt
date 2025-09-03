@@ -1,0 +1,6 @@
+USER    username :nitindube@gmail.com
+        password :123
+
+ADMIN   username:admin@gmail.com
+        password:1234567
+	
